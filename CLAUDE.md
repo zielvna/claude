@@ -3,7 +3,7 @@
 ## Git branches, commits, and pull requests
 
 Only create branches, commits, pushes, or PRs when explicitly asked. When
-you do, use the `ship` skill and follow it.
+you do, use the `deliver` skill and follow it.
 
 ## Practices
 

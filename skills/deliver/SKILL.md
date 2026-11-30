@@ -1,5 +1,5 @@
 ---
-name: ship
+name: deliver
 description: Conventions and steps for creating branches, commits, pushes and pull requests. Use whenever you are about to create a branch, commit, push, or open a PR.
 argument-hint: "[commit | push | pr]"
 allowed-tools: Bash(git status:*), Bash(git log:*), Bash(git for-each-ref:*)
